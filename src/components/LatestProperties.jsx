@@ -1,4 +1,5 @@
 import PropertyCard from "./PropertyCard"
+import { Link } from 'react-router-dom'
 
 function LatestProperties() {
     const properties = [
@@ -9,6 +10,7 @@ function LatestProperties() {
     bedrooms: 3,
     bathrooms: 2,
     kitchen: 1,
+    image: "https://images.unsplash.com/photo-1600596542815-ffad4c1539a9"
   },
   {
     id: 2,
@@ -17,6 +19,7 @@ function LatestProperties() {
     bedrooms: 4,
     bathrooms: 3,
     kitchen: 1,
+    image: "https://images.unsplash.com/photo-1600607687939-ce8a6c25118c"
   },
   {
     id: 3,
@@ -25,6 +28,7 @@ function LatestProperties() {
     bedrooms: 2,
     bathrooms: 2,
     kitchen: 1,
+    image: "https://images.unsplash.com/photo-1600566753086-00f18fb6b3ea"
   },
   {
     id: 4,
@@ -33,6 +37,7 @@ function LatestProperties() {
     bedrooms: 3,
     bathrooms: 2,
     kitchen: 1,
+    image: "https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
   },
 ];
   return (
@@ -45,8 +50,7 @@ function LatestProperties() {
             Discover properties that match your lifestyle and budget.
           </p>
         </div>
-
-        <a href="#">See All Properties</a>
+        <Link to="/properties">See All Properties</Link>
       </div>
       <div className="latest-properties-grid">
         {

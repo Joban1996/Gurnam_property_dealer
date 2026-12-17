@@ -6,8 +6,8 @@ function PropertyCard({ property }) {
       {/* Property Image */}
       <div className="property-card-image">
         <img
-          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
-          alt="Modern house"
+          src={property.image}
+          alt={property.name}
         />
       </div>
 

@@ -1,30 +1,16 @@
-import { useState } from 'react'
-import heroImg from './assets/hero.png'
-import reactLogo from './assets/react.svg'
-import viteLogo from './assets/vite.svg'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import Home from './home'
 import './App.css'
-import Header from './components/Header'
-import Hero from './components/Hero'
-import PropertyTypes from './components/propertyTypes'
-import WhyChooseUs from './components/WhyChooseUs'
-import LatestProperties from './components/LatestProperties'
-import Services from './components/services'
-import Testimonials from './components/testimonials'
-import Footer from './components/Footer'
+import Properties from './components/properties'
 
-function App(){
-
+function App() {
   return (
-    <>
-    <Header/>
-    <Hero/>
-    <PropertyTypes/>
-    <WhyChooseUs/>
-    <LatestProperties/>
-    <Services/>
-    <Testimonials/>
-    <Footer/>
-    </>
+    <BrowserRouter>
+      <Routes>
+        <Route path="/" element={<Home />} />
+        <Route path="/properties" element={<Properties />} />
+      </Routes>
+    </BrowserRouter>
   )
 }
 
